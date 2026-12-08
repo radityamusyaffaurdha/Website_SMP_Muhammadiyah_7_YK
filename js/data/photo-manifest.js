@@ -1,0 +1,3 @@
+/* DIBUAT OTOMATIS oleh tools/siapkan-foto-guru.py - jangan diedit manual.
+   Daftar foto yang tersedia; dipakai untuk menaruh kartu berfoto lebih dulu. */
+window.STAFF_PHOTOS = ["bu-anisa", "bu-asri", "bu-ayun", "bu-denok", "bu-desy", "bu-eny", "bu-evda", "bu-faikah", "bu-fakhri", "bu-fitri", "bu-halimah", "bu-iin", "bu-intan", "bu-maria", "bu-mual", "bu-nofi", "bu-retno", "bu-santi", "bu-sinta", "bu-tika", "bu-tri-utami", "bu-vara", "bu-wahyu", "bu-wuri", "bu-yulia", "pak-agung", "pak-angga", "pak-aref", "pak-dimas", "pak-galih", "pak-halim", "pak-hilman", "pak-indra", "pak-jon", "pak-mijil", "pak-mistarto", "pak-ngadio", "pak-oliver", "pak-pri", "pak-rofiq", "pak-salah", "pak-slamet", "pak-ulil", "pak-untung", "pak-yongki"];

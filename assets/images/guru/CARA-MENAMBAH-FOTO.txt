@@ -1,0 +1,7 @@
+FOLDER FOTO GURU & KARYAWAN
+- Jangan menaruh foto manual di sini. Taruh foto ASLI di folder lain, lalu jalankan:
+      python3 tools/siapkan-foto-guru.py "<folder foto asli>"
+- Format nama file asli = nilai `photo` di js/data/staff.js (contoh: bu-anisa.png, pak_hilman.jpg).
+- Hasil optimasi: guru/<nama>.webp (popup, maks 900x1350) dan guru/thumb/<nama>.webp (kartu, maks 420x630).
+- js/data/photo-manifest.js diperbarui otomatis; urutan kartu (berfoto dulu) otomatis.
+- _cadangan-versi-lama/ = foto versi lama yang berkotak abu-abu (artefak penghapusan latar). Tidak dipakai.
